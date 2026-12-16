@@ -3,6 +3,7 @@ import RevealMath from 'reveal.js/plugin/math';
 import 'reveal.js/reveal.css';
 import 'reveal.js/theme/moon.css';
 import './App.css';
+import In from './course-variant';
 import { LATEX_MACROS } from './latex.macros';
 import BackPropagation from './slides/BackProp/BackPropagation';
 import BinomialPerspective from './slides/BinomialPerspective';
@@ -41,28 +42,34 @@ function App() {
             }}
             plugins={[RevealMath.KaTeX]}
         >
-            <Slide>
-                <h2 className="r-fit-text">Mathematik als Fundament</h2>
-                <h3 className="r-fit-text">Grundlagen für IT und Programmierung</h3>
-            </Slide>
+            <In v="math">
+                <Slide>
+                    <h2 className="r-fit-text">Mathematik als Fundament</h2>
+                    <h3 className="r-fit-text">Grundlagen für IT und Programmierung</h3>
+                </Slide>
 
-            <NumberLine />
-            <PositionalNotation />
-            <CoordinateSystems />
-            <BinomialPerspective />
-            <TermsMiscellaneous />
+                <NumberLine />
+                <PositionalNotation />
+                <CoordinateSystems />
+                <BinomialPerspective />
+                <TermsMiscellaneous />
 
-            <LinearFunctionsIntro />
-            <LinearFunctionsTasks1 />
-            <LinearFunctionsTasks2 />
+                <LinearFunctionsIntro />
+                <LinearFunctionsTasks1 />
+                <LinearFunctionsTasks2 />
 
-            <TrigonometryIntro />
-            <TrigAstronomy />
-            <TrigonometryRadians />
+                <TrigonometryIntro />
+                <TrigAstronomy />
+                <TrigonometryRadians />
+            </In>
 
-            <DifferenceQuotient />
+            <In v={['math', 'backprop']}>
+                <DifferenceQuotient />
+            </In>
 
-            <BackPropagation />
+            <In v="backprop">
+                <BackPropagation />
+            </In>
         </Deck>
     );
 }

@@ -4,8 +4,11 @@
     "version": "0.0.0",
     "type": "module",
     "scripts": {
-        "dev": "vite",
-        "build": "tsc -b && vite build",
+        "dev:math": "VITE_COURSE_VARIANT=math vite",
+        "dev:backprop": "VITE_COURSE_VARIANT=backprop vite",
+        "build:math": "tsc -b && VITE_COURSE_VARIANT=math vite build --outDir dist/math",
+        "build:backprop": "tsc -b && VITE_COURSE_VARIANT=backprop vite build --outDir dist/backprop",
+        "build": "tsc -b && npm run build:math && npm run build:backprop",
         "lint": "eslint .",
         "preview": "vite preview",
         "predeploy": "npm run build",
