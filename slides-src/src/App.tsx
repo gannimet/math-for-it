@@ -17,6 +17,7 @@ import LinearFunctionsTasks1 from './slides/LinearFunctionsTasks1';
 import LinearFunctionsTasks2 from './slides/LinearFunctionsTasks2';
 import NumberLine from './slides/NumberLine';
 import PositionalNotation from './slides/PositionalNotation';
+import PowerRule from './slides/PowerRule';
 import TermsMiscellaneous from './slides/TermsMiscellaneous';
 import TrigAstronomy from './slides/TrigAstronomy';
 import TrigonometryIntro from './slides/TrigonometryIntro';
@@ -70,6 +71,7 @@ function App() {
             <In v="math">
                 <DifferenceQuotientTasks1 />
                 <DifferenceQuotientTasks2 />
+                <PowerRule />
                 <DerivativeTasks1 />
             </In>
 
