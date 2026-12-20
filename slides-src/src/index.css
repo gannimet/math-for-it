@@ -40,6 +40,12 @@ body {
                 content: counter(item, lower-alpha) ') ';
             }
         }
+
+        &.inline {
+            display: grid;
+            grid-template-columns: repeat(3, 1fr);
+            align-items: center;
+        }
     }
 
     ol.main-tasks,

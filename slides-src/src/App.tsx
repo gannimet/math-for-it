@@ -8,7 +8,10 @@ import { LATEX_MACROS } from './latex.macros';
 import BackPropagation from './slides/BackProp/BackPropagation';
 import BinomialPerspective from './slides/BinomialPerspective';
 import CoordinateSystems from './slides/CoordinateSystems';
+import DerivativeTasks1 from './slides/DerivativeTasks1';
 import DifferenceQuotient from './slides/DifferenceQuotient';
+import DifferenceQuotientTasks1 from './slides/DifferenceQuotientTasks1';
+import DifferenceQuotientTasks2 from './slides/DifferenceQuotientTasks2';
 import LinearFunctionsIntro from './slides/LinearFunctionsIntro';
 import LinearFunctionsTasks1 from './slides/LinearFunctionsTasks1';
 import LinearFunctionsTasks2 from './slides/LinearFunctionsTasks2';
@@ -63,8 +66,11 @@ function App() {
                 <TrigonometryRadians />
             </In>
 
-            <In v={['math', 'backprop']}>
-                <DifferenceQuotient />
+            <DifferenceQuotient />
+            <In v="math">
+                <DifferenceQuotientTasks1 />
+                <DifferenceQuotientTasks2 />
+                <DerivativeTasks1 />
             </In>
 
             <In v="backprop">

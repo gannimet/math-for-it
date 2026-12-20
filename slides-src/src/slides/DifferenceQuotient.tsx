@@ -178,12 +178,6 @@ export default function DifferenceQuotient() {
                     </Mafs>
                 </div>
             </Slide>
-
-            <Slide>
-                <h2 data-id="dq-heading">Ableitungen</h2>
-
-                <div className="r-stretch"></div>
-            </Slide>
         </>
     );
 }
