@@ -8,6 +8,8 @@ import { LATEX_MACROS } from './latex.macros';
 import BackPropagation from './slides/BackProp/BackPropagation';
 import BinomialPerspective from './slides/BinomialPerspective';
 import CoordinateSystems from './slides/CoordinateSystems';
+import DerivativeAdditionRule from './slides/DerivativeAdditionRule';
+import DerivativePowerRule from './slides/DerivativePowerRule';
 import DerivativeTasks1 from './slides/DerivativeTasks1';
 import DifferenceQuotient from './slides/DifferenceQuotient';
 import DifferenceQuotientTasks1 from './slides/DifferenceQuotientTasks1';
@@ -17,7 +19,6 @@ import LinearFunctionsTasks1 from './slides/LinearFunctionsTasks1';
 import LinearFunctionsTasks2 from './slides/LinearFunctionsTasks2';
 import NumberLine from './slides/NumberLine';
 import PositionalNotation from './slides/PositionalNotation';
-import PowerRule from './slides/PowerRule';
 import TermsMiscellaneous from './slides/TermsMiscellaneous';
 import TrigAstronomy from './slides/TrigAstronomy';
 import TrigonometryIntro from './slides/TrigonometryIntro';
@@ -71,7 +72,8 @@ function App() {
             <In v="math">
                 <DifferenceQuotientTasks1 />
                 <DifferenceQuotientTasks2 />
-                <PowerRule />
+                <DerivativePowerRule />
+                <DerivativeAdditionRule />
                 <DerivativeTasks1 />
             </In>
 

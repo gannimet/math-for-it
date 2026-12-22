@@ -33,10 +33,9 @@ export default function DerivativeTasks1() {
 
                     <Fragment>
                         <li>
-                            Eine künstliche Intelligenz lernt durch das Optimieren einer
-                            einstellbaren Zahl <MathEl tex={String.raw`w`} />, dem „Gewicht“.
-                            Angenommen, ihr Fehler hängt nach folgender Vorschrift von{' '}
-                            <MathEl tex={String.raw`w`} /> ab:{' '}
+                            Eine künstliche Intelligenz lernt durch das Optimieren eines Gewichts{' '}
+                            <MathEl tex={String.raw`w`} />. Angenommen, der Fehler der KI hängt nach
+                            folgender Vorschrift von <MathEl tex={String.raw`w`} /> ab:{' '}
                             <MathEl tex={String.raw`E(w) = (w − 4)^2 + 1`} />.
                         </li>
 
