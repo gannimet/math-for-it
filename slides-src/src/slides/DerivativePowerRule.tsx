@@ -1,5 +1,6 @@
 import { Slide } from '@revealjs/react';
 import { Coordinates, LaTeX, Mafs, Polygon, Theme } from 'mafs';
+import MathEl from '../common/MathEl';
 import { MafsColors } from '../consts';
 
 export default function DerivativePowerRule() {
@@ -233,6 +234,42 @@ export default function DerivativePowerRule() {
                             <LaTeX at={[0, -1]} tex={String.raw`\text{(Die „Power-Rule“)}`} />
                         </g>
                     </Mafs>
+                </div>
+            </Slide>
+
+            <Slide data-auto-animate>
+                <h2>Ableitungsregeln</h2>
+
+                <div className="r-stretch">
+                    <div className="deriv-example fragment">
+                        <MathEl
+                            tex={String.raw`
+                            f(x) = 5x^4
+                            \;\rightarrow\;
+                            \dfrac{\mathrm{d} f(x)}{\mathrm{d} x} = 20x^3
+                            `}
+                        />
+                    </div>
+
+                    <div className="deriv-example fragment">
+                        <MathEl
+                            tex={String.raw`
+                            g(x) = 7x
+                            \;\rightarrow\;
+                            \dfrac{\mathrm{d} g(x)}{\mathrm{d} x} = 7
+                            `}
+                        />
+                    </div>
+
+                    <div className="deriv-example fragment">
+                        <MathEl
+                            tex={String.raw`
+                            h(x) = 3x^{-2}
+                            \;\rightarrow\;
+                            \dfrac{\mathrm{d} h(x)}{\mathrm{d} x} = -6x^{-3}
+                            `}
+                        />
+                    </div>
                 </div>
             </Slide>
         </>
