@@ -2,11 +2,12 @@ import { Slide } from '@revealjs/react';
 import { Coordinates, LaTeX, Mafs, Polygon, Theme } from 'mafs';
 import MathEl from '../common/MathEl';
 import { MafsColors } from '../consts';
+import DerivativePowerRuleMultiple from './DerivativePowerRuleMultiple';
 
 export default function DerivativePowerRule() {
     const SQUARE = { x: -8.5, y: 2, width: 4 };
     const dx = 0.6;
-    const polygonOffset = 0.1;
+    const polygonOffset = 0.03;
 
     return (
         <>
@@ -200,6 +201,8 @@ export default function DerivativePowerRule() {
                 </div>
             </Slide>
 
+            <DerivativePowerRuleMultiple />
+
             <Slide data-auto-animate>
                 <h2>Ableitungsregeln</h2>
 
@@ -216,13 +219,18 @@ export default function DerivativePowerRule() {
 
                         <g style={{ fontSize: '0.7em' }}>
                             <LaTeX
-                                at={[0, 3]}
-                                tex={String.raw`\text{Die Regel lässt sich verallgemeinern:}`}
+                                at={[0, 2.5]}
+                                tex={String.raw`
+                                    \begin{aligned}
+                                    &\text{Die Regel lässt sich verallgemeinern} \\
+                                    &\text{für beliebige Koeffizienten und Exponenten:}
+                                    \end{aligned}
+                                `}
                             />
                         </g>
 
                         <LaTeX
-                            at={[0, 1]}
+                            at={[0, 0]}
                             tex={String.raw`
                                     \dfrac{\mathrm{d} ax^n}{\mathrm{d} x}
                                     =
@@ -231,7 +239,7 @@ export default function DerivativePowerRule() {
                         />
 
                         <g className="fragment" style={{ fontSize: '0.7em' }}>
-                            <LaTeX at={[0, -1]} tex={String.raw`\text{(Die „Power-Rule“)}`} />
+                            <LaTeX at={[0, -2]} tex={String.raw`\text{(Die „Power-Rule“)}`} />
                         </g>
                     </Mafs>
                 </div>
