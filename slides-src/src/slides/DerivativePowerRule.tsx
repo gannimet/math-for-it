@@ -181,7 +181,7 @@ export default function DerivativePowerRule() {
                                 tex={String.raw`
                                 \begin{aligned}
                                     &\text{Uns interessiert das Verhältnis „rise over run“,} \\
-                                    &\text{wir teilen also durch } \mathrm{d} x\text{:}
+                                    &\text{wir teilen also durch } \textcolor{${MafsColors.yellow}}{\mathrm{d} x}\text{:}
                                 \end{aligned}
                             `}
                             />
