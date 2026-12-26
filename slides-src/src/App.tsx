@@ -23,6 +23,7 @@ import TermsMiscellaneous from './slides/TermsMiscellaneous';
 import TrigAstronomy from './slides/TrigAstronomy';
 import TrigonometryIntro from './slides/TrigonometryIntro';
 import TrigonometryRadians from './slides/TrigonometryRadians';
+import VectorsIntro from './slides/VectorsIntro';
 
 function App() {
     return (
@@ -75,6 +76,8 @@ function App() {
                 <DerivativePowerRule />
                 <DerivativeAdditionRule />
                 <DerivativeTasks1 />
+
+                <VectorsIntro />
             </In>
 
             <In v="backprop">
