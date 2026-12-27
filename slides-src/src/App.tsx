@@ -10,6 +10,7 @@ import BinomialPerspective from './slides/BinomialPerspective';
 import CoordinateSystems from './slides/CoordinateSystems';
 import DerivativeAdditionRule from './slides/DerivativeAdditionRule';
 import DerivativePowerRule from './slides/DerivativePowerRule';
+import DerivativeSine from './slides/DerivativeSine';
 import DerivativeTasks1 from './slides/DerivativeTasks1';
 import DifferenceQuotient from './slides/DifferenceQuotient';
 import DifferenceQuotientTasks1 from './slides/DifferenceQuotientTasks1';
@@ -75,6 +76,7 @@ function App() {
                 <DifferenceQuotientTasks2 />
                 <DerivativePowerRule />
                 <DerivativeAdditionRule />
+                <DerivativeSine />
                 <DerivativeTasks1 />
 
                 <VectorsIntro />
