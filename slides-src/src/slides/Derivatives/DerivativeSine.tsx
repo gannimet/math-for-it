@@ -1,8 +1,8 @@
 import { Slide } from '@revealjs/react';
 import { Circle, Coordinates, LaTeX, Line, Mafs, Plot, Point, Polygon, Theme } from 'mafs';
 import { useState } from 'react';
-import RotatedLaTeX from '../common/RotatedLaTeX';
-import { MafsColors } from '../consts';
+import RotatedLaTeX from '../../common/RotatedLaTeX';
+import { MafsColors } from '../../consts';
 
 export default function DerivativeSine() {
     const [theta, setTheta] = useState(Math.PI / 3);

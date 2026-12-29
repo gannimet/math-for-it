@@ -1,7 +1,7 @@
 import { Slide } from '@revealjs/react';
 import { Coordinates, LaTeX, Mafs, Polygon, Theme } from 'mafs';
-import MathEl from '../common/MathEl';
-import { MafsColors } from '../consts';
+import MathEl from '../../common/MathEl';
+import { MafsColors } from '../../consts';
 import DerivativePowerRuleMultiple from './DerivativePowerRuleMultiple';
 
 export default function DerivativePowerRule() {

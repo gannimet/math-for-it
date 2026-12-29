@@ -1,7 +1,7 @@
 import { Slide } from '@revealjs/react';
 import { Coordinates, LaTeX, Mafs, Polygon, Theme } from 'mafs';
 import { Fragment as ReactFragment } from 'react';
-import { MafsColors } from '../consts';
+import { MafsColors } from '../../consts';
 
 export type Square = {
     x: number;

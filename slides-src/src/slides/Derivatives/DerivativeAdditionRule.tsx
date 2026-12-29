@@ -1,7 +1,7 @@
 import { Slide } from '@revealjs/react';
 import { Coordinates, LaTeX, Line, Mafs, Plot, Polygon, Text, Theme } from 'mafs';
-import { Brace } from '../common/Brace';
-import MathEl from '../common/MathEl';
+import { Brace } from '../../common/Brace';
+import MathEl from '../../common/MathEl';
 
 export default function DerivativeAdditionRule() {
     const f = (x: number) => (1 / 8) * Math.pow(x + 1, 2) + 0.5;

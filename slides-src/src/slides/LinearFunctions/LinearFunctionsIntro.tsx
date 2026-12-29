@@ -1,7 +1,7 @@
 import { Slide } from '@revealjs/react';
 import { Coordinates, LaTeX, Line, Mafs, Polygon, Theme, useMovablePoint } from 'mafs';
 import { useEffect, useState } from 'react';
-import MathEl from '../common/MathEl';
+import MathEl from '../../common/MathEl';
 
 const TEXT_GAP_HORIZONTAL = 1.4;
 const TEXT_GAP_VERTICAL = 0.6;

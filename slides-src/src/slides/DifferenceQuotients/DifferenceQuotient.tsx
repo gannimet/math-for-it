@@ -12,8 +12,8 @@ import {
     vec,
 } from 'mafs';
 import { useState } from 'react';
-import { useFragmentVisibility } from '../common/use-fragment-visibility';
-import { MafsColors } from '../consts';
+import { useFragmentVisibility } from '../../common/use-fragment-visibility';
+import { MafsColors } from '../../consts';
 
 function f(x: number) {
     return Math.pow(x - 2, 2) / 12 + 1;

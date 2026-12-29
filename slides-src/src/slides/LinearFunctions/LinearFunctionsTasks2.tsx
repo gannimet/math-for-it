@@ -1,5 +1,5 @@
 import { Fragment, Slide } from '@revealjs/react';
-import MathEl from '../common/MathEl';
+import MathEl from '../../common/MathEl';
 
 export default function LinearFunctionsTasks2() {
     return (
